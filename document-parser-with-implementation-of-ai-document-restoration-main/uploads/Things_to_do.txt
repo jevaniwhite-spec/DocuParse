@@ -1,0 +1,37 @@
+Everything I need to do:
+
+Favourite (Done!)
+Rename (Done!)
+Delete (Done!)
+File info (Done!)
+Add memo (Done!)
+Download (Done!)
+Preview (Done! Works fully in browswer, pdf view breaks in flask)
+Restore (Talk with Luke about his doc parser, that can be implemented)
+Search functionality and filtering (Done!)
+Add "Incomplete" popup modal to create folder and recycle bin (Done!)
+Add the container CSS (Breaks page, leave)
+Add logo (Done!)
+Do week before meeting mins (Done!)
+Create a range of dummy files to go with upload (Done!)
+Upload meeting minutes to Git (Done!)
+Update corpus readme 
+Complete my section of technical report (Done!)
+Writing the readme file (Luke did this)
+
+Ensure all sections of report are done AND images are organised
+Talk to Sid about user reviews in incomplete and Document parser in technical content
+Fix report images (Figures?)
+Complete Conclusion
+Do demo vid
+
+
+
+DB stuff
+
+SQL PASSWORD BigDave123$ 
+(USE THIS ON LINE 24 AND REPLACE 1234 BUT DO NOT COMMIT THAT CODE THIS JUST MAKES IT SO YOU CAN ACCESS FLASK LIVE SERVER)
+
+Login deets:
+test@email.com
+SleepingBabyLions

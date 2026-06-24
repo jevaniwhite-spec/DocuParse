@@ -1,0 +1,35 @@
+DocuParse requires a few depedencies you need to install in order for it to run as intended.
+In order to run this program you will need to pip install the following:
+
+required pip installs:
+pip install flask
+pip install bcrypt
+pip install pytesseract
+pip install pillow
+pip install reportlab
+pip install opencv-python
+pip install numpy
+
+You will also need to install tesseract ocr directly and add it to your file path https://tesseract-ocr.github.io/tessdoc/Installation.html is the installation link
+
+To run flask, paste this command into your terminal:python -m flask --app PythonBackend run
+Copy the link generated (It may take about 20 seconds to create first time) and paste it into your browser.
+
+IMPORTANT!!
+You may want to comment out the db mannager file as to make it function you need to install mysql workbench and set up a password in order to connect to the database and replace the password with your own(the project is capeable of working without it however saved documents and login may not function as intended and you may refer to the demo video in order to see proper function if this is the case)
+
+If you wish to install my sql workbench to try, use this link: https://dev.mysql.com/downloads/windows/installer/8.0.html and install the 2.1mb version.
+
+Follow all instructions during the installation process, select the "full" installation, do not create a user account but do create an account and save the password you create. When fully installed you will need to do three things, change the password secti in DBmanager from 1234 to your new password, install the MySQL and Database Client JDBC extentions on visual studeo, and under the new "database" option on the left of your screen, fill out the following info:
+
+Name: DocuParse
+Group: Parent
+Host: 127.0.01
+Username: root
+Port: 3306
+Password: (The password you created when installing MySQL workbench)
+Database: DocuParse
+
+Then simply save your connection and connect. If all is correct you will have your connection to the db. Simply run the above stated flask run command and copy the link generated and paste it into your browser. 
+
+To login, your username will be: "test@email.com", and your password will be: "SleepingBabyLions".
